@@ -1,0 +1,6 @@
+{
+  "name": "NutriPlan AI",
+  "description": "Personalized AI diet and macro nutrition planner tailored to your biometrics, fitness goals, and culinary preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
